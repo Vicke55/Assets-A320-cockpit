@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "latestVersion": "10.22",
+  "message": "A new version of GeoFS A320 Cockpit is available.",
+  "url": "https://raw.githubusercontent.com/Vicke55/Assets-A320-cockpit/main/geofs-a320-cockpit.user.js",
+  "title": "What's new in 10.22",
+  "changes": [
+    "Update notice: a popup appears a few seconds after the game starts when a newer version exists",
+    "Cold & dark mode and POWER ON on the EFB",
+    "Sound mode: AUTO / INSIDE / OUTSIDE / OFF",
+    "PFD, NAV and ENG calibration on the EFB, optional COCKPIT menu button with Advanced settings"
+    "A321-232 rudder bug fix" 
+  ]
+}
